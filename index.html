@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Our Gallery — Memories Together</title>
+
+    <meta
+        name="description"
+        content="A private gallery for our memories, friends, and unforgettable moments."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+    <button id="musicButton" class="music-button">
+    🎵 Music
+    </button>
+
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">✦</span>
+                <span>Our<span>Gallery</span></span>
+            </a>
+
+            <nav class="nav-menu">
+                <a href="index.html" class="active">Home</a>
+                <a href="pages/gallery.html">Gallery</a>
+                <a href="pages/friends.html">Friends</a>
+                <a href="pages/memories.html">Memories</a>
+            </nav>
+
+            <button class="menu-button" id="menuButton">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+
+
+    <main>
+
+        <section class="hero">
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-content">
+
+                <p class="hero-small">
+                    OUR DIGITAL MEMORY
+                </p>
+
+                <h1>
+                    Moments that
+                    <span>stay forever.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Tempat untuk menyimpan semua cerita, tawa,
+                    perjalanan, dan momen kecil yang pernah kita lalui bersama.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="pages/gallery.html" class="btn btn-primary" id="enterGallery">
+                        Explore Gallery
+                        <span>→</span>
+                    </a>
+
+                    <a href="#about" class="btn btn-secondary">
+                        Our Story
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="scroll-indicator">
+                <span></span>
+                Scroll to explore
+            </div>
+
+        </section>
+
+
+        <section class="intro section" id="about">
+
+            <div class="section-label">
+                <span></span>
+                ABOUT US
+            </div>
+
+            <div class="intro-grid">
+
+                <div>
+                    <h2>
+                        Not just photos.
+                        <br>
+                        <em>It's our story.</em>
+                    </h2>
+                </div>
+
+                <div>
+                    <p class="intro-text">
+                        Setiap foto punya cerita.
+                        Ada hari yang biasa saja, ada hari yang
+                        tidak akan pernah kita lupakan.
+                    </p>
+
+                    <p class="intro-text">
+                        Website ini dibuat sebagai tempat kecil
+                        untuk mengabadikan semuanya.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="video-player section" aria-labelledby="video-player-title">
+
+            <div class="section-heading">
+
+                <div>
+                    <div class="section-label">
+                        <span></span>
+                        WATCH TOGETHER
+                    </div>
+
+                    <h2 id="video-player-title">
+                        Press play on
+                        <em>the moment.</em>
+                    </h2>
+                </div>
+
+                <p class="video-player-note">
+                    A moving memory, ready whenever you are.
+                </p>
+
+            </div>
+
+            <div class="video-player-frame">
+                <video
+                    controls
+                    preload="metadata"
+                    poster="assets/images/photo11.jpg"
+                    aria-label="Our featured memory video">
+                    <source src="assets/images/vlog1.mp4" type="video/mp4">
+                    Your browser does not support the video player.
+                </video>
+            </div>
+
+        </section>
+
+
+        <section class="stats section">
+
+            <div class="stat-card">
+                <strong>100++</strong>
+                <span>Moments</span>
+            </div>
+
+            <div class="stat-card">
+                <strong>12</strong>
+                <span>Friends</span>
+            </div>
+
+            <div class="stat-card">
+                <strong>∞</strong>
+                <span>Events</span>
+            </div>
+
+            <div class="stat-card">
+                <strong>2023 - forever</strong>
+                <span>Years together</span>
+            </div>
+
+        </section>
+
+
+        <section class="featured section">
+
+            <div class="section-heading">
+
+                <div>
+                    <div class="section-label">
+                        <span></span>
+                        FEATURED MOMENTS
+                    </div>
+
+                    <h2>
+                        Recent memories
+                    </h2>
+                </div>
+
+                <a href="pages/gallery.html" class="view-all">
+                    View all →
+                </a>
+
+            </div>
+
+
+            <div class="spotlight-gallery" data-spotlight-gallery>
+
+                <figure class="spotlight-photo">
+                    <img
+                        src="assets/images/photo1.jpg"
+                        alt="Memory 1"
+                        data-spotlight-image
+                    >
+
+                    <figcaption class="photo-overlay">
+                        <span data-spotlight-date>JUL 2026</span>
+                        <h3 data-spotlight-title>Another day to remember</h3>
+                    </figcaption>
+                </figure>
+
+                <div class="spotlight-choices" aria-label="Choose a spotlight photo" data-spotlight-choices>
+                    <button class="spotlight-choice active" type="button" data-image="assets/images/photo1.jpg" data-title="Another day to remember" data-date="JUL 2026" aria-label="Choose Another day to remember">
+                        <img src="assets/images/photo1.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo2.jpg" data-title="Random moments" data-date="JUN 2026" aria-label="Choose Random moments">
+                        <img src="assets/images/photo2.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo3.jpg" data-title="Good times" data-date="JUN 2026" aria-label="Choose Good times">
+                        <img src="assets/images/photo3.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo4.jpg" data-title="After school" data-date="MAY 2026" aria-label="Choose After school">
+                        <img src="assets/images/photo4.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo5.jpg" data-title="The beginning of another story" data-date="APR 2026" aria-label="Choose The beginning of another story">
+                        <img src="assets/images/photo5.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo6.jpg" data-title="Classroom" data-date="APR 2026" aria-label="Choose Classroom">
+                        <img src="assets/images/photo6.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo7.jpg" data-title="The journey" data-date="MAR 2026" aria-label="Choose The journey">
+                        <img src="assets/images/photo7.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo8.jpg" data-title="Just another day" data-date="MAR 2026" aria-label="Choose Just another day">
+                        <img src="assets/images/photo8.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo9.jpg" data-title="Together" data-date="FEB 2026" aria-label="Choose Together">
+                        <img src="assets/images/photo9.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo11.jpg" data-title="Late afternoon" data-date="JAN 2026" aria-label="Choose Late afternoon">
+                        <img src="assets/images/photo11.jpg" alt="">
+                    </button>
+                    <button class="spotlight-choice" type="button" data-image="assets/images/photo12.jpg" data-title="One more memory" data-date="JAN 2026" aria-label="Choose One more memory">
+                        <img src="assets/images/photo12.jpg" alt="">
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="quote-section">
+
+            <div class="quote-inner">
+
+                <span class="quote-mark">“</span>
+
+                <blockquote>
+                    Some memories become
+                    stories we tell forever.
+                </blockquote>
+
+                <p>
+                    — Our Gallery
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <section class="friends-preview section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <div class="section-label">
+                        <span></span>
+                        THE PEOPLE
+                    </div>
+
+                    <h2>
+                        Meet the orsu team
+                    </h2>
+
+                </div>
+
+                <a href="pages/friends.html" class="view-all">
+                    See everyone →
+                </a>
+
+            </div>
+
+
+            <div class="friends-grid">
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person1.jpg" alt="">
+                    </div>
+
+                    <h3>Your Name</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person2.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Two</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person3.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Three</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person4.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Four</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person5.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Five</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person6.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Six</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person7.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Seven</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person8.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Eight</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person9.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Nine</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person10.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Ten</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person11.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Eleven</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+                <div class="friend-card">
+
+                    <div class="avatar">
+                        <img src="assets/images/avatars/person12.jpg" alt="">
+                    </div>
+
+                    <h3>Friend Twelve</h3>
+                    <p>Nickname</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div>
+
+                <a href="#" class="logo">
+                    <span class="logo-icon">✦</span>
+                    Our<span>Gallery</span>
+                </a>
+
+                <p>
+                    A little place for
+                    our biggest memories.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+                    <h4>Explore</h4>
+                    <a href="pages/gallery.html">Gallery</a>
+                    <a href="pages/friends.html">Friends</a>
+                    <a href="pages/memories.html">Memories</a>
+                </div>
+
+                <div>
+                    <h4>Connect</h4>
+                    <a href="#">Instagram</a>
+                    <a href="#">TikTok</a>
+                    <a href="#">Contact</a>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+            <p>
+                © 2026 OurGallery. Made with memories.
+            </p>
+        </div>
+
+    </footer>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>

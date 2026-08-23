@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gallery — OurGallery</title>
+
+    <meta
+        name="description"
+        content="Collection of our favorite memories."
+    >
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<header class="navbar">
+    <div class="nav-container">
+
+        <a href="../index.html" class="logo">
+            <span class="logo-icon">✦</span>
+            <span>Our<span>Gallery</span></span>
+        </a>
+
+        <nav class="nav-menu">
+            <a href="../index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="friends.html">Friends</a>
+            <a href="memories.html">Memories</a>
+        </nav>
+
+        <button class="menu-button" id="menuButton">
+            ☰
+        </button>
+
+    </div>
+</header>
+
+
+<!-- =====================================================
+     GALLERY HEADER
+===================================================== -->
+
+<main>
+
+<section class="gallery-header">
+
+    <div class="gallery-header-inner">
+
+        <div class="section-label">
+            <span></span>
+            OUR COLLECTION
+        </div>
+
+        <h1>
+            Every picture has
+            <em>a story.</em>
+        </h1>
+
+        <p>
+            Kumpulan momen yang pernah kita abadikan.
+            Dari hari biasa sampai hari yang tidak akan pernah dilupakan.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     GALLERY CONTROLS
+===================================================== -->
+
+<section class="gallery-section">
+
+    <div class="gallery-toolbar">
+
+        <div class="filter-buttons">
+
+            <button
+                class="filter-btn active"
+                data-filter="all"
+            >
+                All
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="school"
+            >
+                School
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="trip"
+            >
+                Trip
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="friends"
+            >
+                Friends
+            </button>
+
+            <button
+                class="filter-btn"
+                data-filter="random"
+            >
+                Random
+            </button>
+
+        </div>
+
+
+        <div class="gallery-search">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                id="gallerySearch"
+                placeholder="Search memories..."
+            >
+
+        </div>
+
+    </div>
+
+
+    <!-- =================================================
+         GALLERY INFO
+    ================================================= -->
+
+    <div class="gallery-info">
+
+        <div>
+            <strong id="photoCount">12</strong>
+            <span>memories</span>
+        </div>
+
+        <div class="gallery-sort">
+            <span>Sort:</span>
+
+            <select id="sortGallery">
+                <option value="newest">Newest</option>
+                <option value="oldest">Oldest</option>
+                <option value="name">Name</option>
+            </select>
+        </div>
+
+    </div>
+
+
+    <!-- =================================================
+         PHOTO GRID
+    ================================================= -->
+
+    <div class="gallery-grid" id="galleryGrid">
+
+
+        <!-- PHOTO 1 -->
+
+        <article
+            class="gallery-item tall"
+            data-category="friends"
+            data-title="The Crew"
+            data-date="2026-07-20"
+        >
+
+            <img
+                src="../assets/images/photo1.jpg"
+                alt="The Crew"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>FRIENDS • JUL 2026</span>
+                    <h3>The Crew</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 2 -->
+
+        <article
+            class="gallery-item"
+            data-category="school"
+            data-title="After School"
+            data-date="2026-07-12"
+        >
+
+            <img
+                src="../assets/images/photo2.jpg"
+                alt="After School"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>SCHOOL • JUL 2026</span>
+                    <h3>After School</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 3 -->
+
+        <article
+            class="gallery-item"
+            data-category="random"
+            data-title="Random Day"
+            data-date="2026-07-05"
+        >
+
+            <img
+                src="../assets/images/photo3.jpg"
+                alt="Random Day"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>RANDOM • JUL 2026</span>
+                    <h3>Random Day</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 4 -->
+
+        <article
+            class="gallery-item wide"
+            data-category="trip"
+            data-title="Weekend Trip"
+            data-date="2026-06-28"
+        >
+
+            <img
+                src="../assets/images/photo4.jpg"
+                alt="Weekend Trip"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>TRIP • JUN 2026</span>
+                    <h3>Weekend Trip</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 5 -->
+
+        <article
+            class="gallery-item"
+            data-category="friends"
+            data-title="Good Times"
+            data-date="2026-06-20"
+        >
+
+            <img
+                src="../assets/images/photo5.jpg"
+                alt="Good Times"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>FRIENDS • JUN 2026</span>
+                    <h3>Good Times</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 6 -->
+
+        <article
+            class="gallery-item"
+            data-category="school"
+            data-title="Classroom"
+            data-date="2026-06-15"
+        >
+
+            <img
+                src="../assets/images/photo6.jpg"
+                alt="Classroom"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>SCHOOL • JUN 2026</span>
+                    <h3>Classroom</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 7 -->
+
+        <article
+            class="gallery-item tall"
+            data-category="trip"
+            data-title="The Journey"
+            data-date="2026-05-28"
+        >
+
+            <img
+                src="../assets/images/photo7.jpg"
+                alt="The Journey"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>TRIP • MAY 2026</span>
+                    <h3>The Journey</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 8 -->
+
+        <article
+            class="gallery-item"
+            data-category="random"
+            data-title="Just Another Day"
+            data-date="2026-05-20"
+        >
+
+            <img
+                src="../assets/images/photo8.jpg"
+                alt="Just Another Day"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>RANDOM • MAY 2026</span>
+                    <h3>Just Another Day</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 9 -->
+
+        <article
+            class="gallery-item"
+            data-category="friends"
+            data-title="Together"
+            data-date="2026-05-14"
+        >
+
+            <img
+                src="../assets/images/photo9.jpg"
+                alt="Together"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>FRIENDS • MAY 2026</span>
+                    <h3>Together</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 10 -->
+
+        <article
+            class="gallery-item wide"
+            data-category="school"
+            data-title="School Memories"
+            data-date="2026-04-20"
+        >
+
+            <img
+                src="../assets/images/photo10.jpg"
+                alt="School Memories"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>SCHOOL • APR 2026</span>
+                    <h3>School Memories</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 11 -->
+
+        <article
+            class="gallery-item"
+            data-category="random"
+            data-title="Late Afternoon"
+            data-date="2026-04-10"
+        >
+
+            <img
+                src="../assets/images/photo11.jpg"
+                alt="Late Afternoon"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>RANDOM • APR 2026</span>
+                    <h3>Late Afternoon</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+        <!-- PHOTO 12 -->
+
+        <article
+            class="gallery-item"
+            data-category="trip"
+            data-title="One More Memory"
+            data-date="2026-03-30"
+        >
+
+            <img
+                src="../assets/images/photo12.jpg"
+                alt="One More Memory"
+                loading="lazy"
+            >
+
+            <div class="gallery-item-overlay">
+
+                <div>
+                    <span>TRIP • MAR 2026</span>
+                    <h3>One More Memory</h3>
+                </div>
+
+                <button class="open-photo">
+                    ↗
+                </button>
+
+            </div>
+
+        </article>
+
+
+    </div>
+
+
+    <!-- EMPTY STATE -->
+
+    <div
+        class="gallery-empty"
+        id="galleryEmpty"
+    >
+
+        <div>⌕</div>
+
+        <h3>No memories found</h3>
+
+        <p>
+            Coba gunakan kata pencarian atau kategori lain.
+        </p>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- =====================================================
+     LIGHTBOX
+===================================================== -->
+
+<div
+    class="lightbox"
+    id="lightbox"
+>
+
+    <button
+        class="lightbox-close"
+        id="lightboxClose"
+    >
+        ×
+    </button>
+
+
+    <button
+        class="lightbox-prev"
+        id="lightboxPrev"
+    >
+        ‹
+    </button>
+
+
+    <div class="lightbox-content">
+
+        <img
+            id="lightboxImage"
+            src=""
+            alt=""
+        >
+
+        <div class="lightbox-details">
+
+            <span id="lightboxCategory">
+                FRIENDS • JUL 2026
+            </span>
+
+            <h2 id="lightboxTitle">
+                The Crew
+            </h2>
+
+        </div>
+
+    </div>
+
+
+    <button
+        class="lightbox-next"
+        id="lightboxNext"
+    >
+        ›
+    </button>
+
+</div>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div>
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">✦</span>
+                Our<span>Gallery</span>
+            </a>
+
+            <p>
+                A little place for
+                our biggest memories.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <div>
+
+                <h4>Explore</h4>
+
+                <a href="../index.html">
+                    Home
+                </a>
+
+                <a href="gallery.html">
+                    Gallery
+                </a>
+
+                <a href="friends.html">
+                    Friends
+                </a>
+
+                <a href="memories.html">
+                    Memories
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 OurGallery. Made with memories.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="../js/app.js"></script>
+
+</body>
+</html>
