@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Memories — Our Gallery</title>
+
+
+    <!-- GOOGLE FONTS -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+        rel="stylesheet">
+
+
+    <!-- MAIN CSS -->
+
+    <link
+        rel="stylesheet"
+        href="../css/style.css">
+
+
+    <style>
+
+        /* =====================================================
+           MEMORIES HERO
+        ===================================================== */
+
+        .memories-hero {
+
+            position: relative;
+
+            min-height: 100vh;
+
+            width: 100%;
+
+            overflow: hidden;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            text-align: center;
+
+            background: #080808;
+
+        }
+
+
+        /* =====================================================
+           VIDEO BACKGROUND
+        ===================================================== */
+
+        .memories-background {
+
+            position: absolute;
+
+            inset: -25px;
+
+            width: calc(100% + 50px);
+
+            height: calc(100% + 50px);
+
+            object-fit: cover;
+
+            z-index: 0;
+
+            pointer-events: none;
+
+            filter:
+                blur(8px)
+                brightness(.45);
+
+            transform: scale(1.05);
+
+        }
+
+
+        /* =====================================================
+           DARK OVERLAY
+        ===================================================== */
+
+        .memories-overlay {
+
+            position: absolute;
+
+            inset: 0;
+
+            z-index: 1;
+
+            pointer-events: none;
+
+            background:
+
+                linear-gradient(
+                    to bottom,
+                    rgba(0,0,0,.55),
+                    rgba(0,0,0,.25),
+                    rgba(0,0,0,.75)
+                );
+
+        }
+
+
+        /* =====================================================
+           HERO CONTENT
+        ===================================================== */
+
+        .memories-content {
+
+            position: relative;
+
+            z-index: 2;
+
+            width: min(900px, 90%);
+
+            margin-top: 60px;
+
+        }
+
+
+        .memories-label {
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            gap: 12px;
+
+            color: rgba(255,255,255,.65);
+
+            font-size: 11px;
+
+            font-weight: 700;
+
+            letter-spacing: 4px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .memories-label span {
+
+            display: block;
+
+            width: 35px;
+
+            height: 1px;
+
+            background:
+                rgba(255,255,255,.5);
+
+        }
+
+
+        .memories-content h1 {
+
+            margin-top: 25px;
+
+            font-family:
+                "Playfair Display",
+                serif;
+
+            font-size:
+                clamp(70px, 12vw, 150px);
+
+            line-height: .85;
+
+            letter-spacing: -6px;
+
+            color: white;
+
+        }
+
+
+        .memories-content h1 em {
+
+            color: rgba(255,255,255,.45);
+
+            font-style: italic;
+
+        }
+
+
+        .memories-description {
+
+            max-width: 520px;
+
+            margin: 35px auto 0;
+
+            color: rgba(255,255,255,.7);
+
+            font-size: 15px;
+
+            line-height: 1.8;
+
+        }
+
+
+        /* =====================================================
+           BUTTON
+        ===================================================== */
+
+        .memories-button {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 12px;
+
+            margin-top: 35px;
+
+            padding: 14px 22px;
+
+            border:
+                1px solid
+                rgba(255,255,255,.25);
+
+            border-radius: 100px;
+
+            color: white;
+
+            background:
+                rgba(255,255,255,.08);
+
+            backdrop-filter:
+                blur(10px);
+
+            font-size: 13px;
+
+            font-weight: 600;
+
+            transition: .3s;
+
+        }
+
+
+        .memories-button:hover {
+
+            background: white;
+
+            color: black;
+
+            transform:
+                translateY(-3px);
+
+        }
+
+
+        /* =====================================================
+           SCROLL
+        ===================================================== */
+
+        .memories-scroll {
+
+            position: absolute;
+
+            z-index: 2;
+
+            bottom: 35px;
+
+            left: 50%;
+
+            transform:
+                translateX(-50%);
+
+            color:
+                rgba(255,255,255,.5);
+
+            font-size: 10px;
+
+            letter-spacing: 3px;
+
+            text-transform: uppercase;
+
+        }
+
+
+        .memories-scroll span {
+
+            display: block;
+
+            width: 1px;
+
+            height: 40px;
+
+            margin:
+                10px auto 0;
+
+            background:
+                rgba(255,255,255,.4);
+
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 600px) {
+
+            .memories-content h1 {
+
+                font-size: 70px;
+
+                letter-spacing: -3px;
+
+            }
+
+            .memories-description {
+
+                font-size: 14px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         NAVBAR
+    ===================================================== -->
+
+    <header class="navbar">
+
+        <div class="nav-container">
+
+
+            <a
+                href="../index.html"
+                class="logo">
+
+                <span class="logo-icon">
+                    ✦
+                </span>
+
+                <span>
+                    Our<span>Gallery</span>
+                </span>
+
+            </a>
+
+
+            <nav class="nav-menu">
+
+                <a href="../index.html">
+                    Home
+                </a>
+
+                <a href="gallery.html">
+                    Gallery
+                </a>
+
+                <a href="friends.html">
+                    Friends
+                </a>
+
+                <a
+                    href="memories.html"
+                    class="active">
+
+                    Memories
+
+                </a>
+
+            </nav>
+
+
+            <button
+                class="menu-button"
+                id="menuButton">
+
+                ☰
+
+            </button>
+
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =====================================================
+         MEMORIES HERO
+    ===================================================== -->
+
+    <main>
+
+        <section
+            class="memories-hero">
+
+
+            <!-- BACKGROUND VIDEO -->
+
+            <video
+                class="memories-background"
+                autoplay
+                muted
+                loop
+                playsinline>
+
+                <source
+                    src="../assets/background.mp4"
+                    type="video/mp4">
+
+            </video>
+
+
+            <!-- DARK OVERLAY -->
+
+            <div
+                class="memories-overlay">
+            </div>
+
+
+            <!-- CONTENT -->
+
+            <div
+                class="memories-content">
+
+
+                <div
+                    class="memories-label">
+
+                    <span></span>
+
+                    OUR STORY
+
+                    <span></span>
+
+                </div>
+
+
+                <h1>
+
+                    <em>Our</em>
+                    Memories
+
+                </h1>
+
+
+                <p
+                    class="memories-description">
+
+                    Some moments disappear
+                    with time.
+
+                    Some become memories
+                    we never want to forget.
+
+                    <br>
+
+                    This is where our story lives.
+
+                </p>
+
+
+                <a
+                    href="#memories"
+                    class="memories-button">
+
+                    Explore Memories
+
+                    <span>
+                        ↓
+                    </span>
+
+                </a>
+
+
+            </div>
+
+
+            <!-- SCROLL -->
+
+            <div
+                class="memories-scroll">
+
+                SCROLL
+
+                <span></span>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- =================================================
+             TEMPORARY SECTION
+        ================================================= -->
+
+        <section
+            id="memories"
+            style="
+                min-height: 80vh;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+                padding: 100px 20px;
+            ">
+
+            <div>
+
+                <div
+                    class="section-label"
+                    style="
+                        justify-content: center;
+                    ">
+
+                    <span></span>
+
+                    MEMORIES
+
+                </div>
+
+
+                <h2
+                    style="
+                        margin-top: 25px;
+                        font-family:
+                            'Playfair Display',
+                            serif;
+                        font-size:
+                            clamp(45px, 7vw, 80px);
+                    ">
+
+                    More memories
+                    <em style="color:#777;">
+                        coming soon.
+                    </em>
+
+                </h2>
+
+
+                <p
+                    style="
+                        max-width: 500px;
+                        margin: 25px auto 0;
+                        color: var(--text-soft);
+                    ">
+
+                    This section will later
+                    contain our timeline,
+                    photos, stories,
+                    and unforgettable moments.
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- =====================================================
+         FOOTER
+    ===================================================== -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <div>
+
+                <a
+                    href="index.html"
+                    class="logo">
+
+                    <span class="logo-icon">
+                        ✦
+                    </span>
+
+                    <span>
+                        Our<span>Gallery</span>
+                    </span>
+
+                </a>
+
+
+                <p
+                    class="footer-description">
+
+                    A place for our photos,
+                    friends, and memories.
+
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div>
+
+                    <h4>
+                        EXPLORE
+                    </h4>
+
+                    <a href="../index.html">
+                        Home
+                    </a>
+
+                    <a href="gallery.html">
+                        Gallery
+                    </a>
+
+                    <a href="friends.html">
+                        Friends
+                    </a>
+
+                    <a href="memories.html">
+                        Memories
+                    </a>
+
+                </div>
+
+
+                <div>
+
+                    <h4>
+                        CONNECT
+                    </h4>
+
+                    <a href="#">
+                        Instagram
+                    </a>
+
+                    <a href="#">
+                        TikTok
+                    </a>
+
+                    <a href="#">
+                        Contact
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            © 2026 Our Gallery.
+            Made for the memories.
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- MAIN JAVASCRIPT -->
+
+    <script
+        src="../js/app.js">
+    </script>
+
+
+</body>
+
+</html>
